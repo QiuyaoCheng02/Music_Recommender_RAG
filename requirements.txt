@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+pandas
+numpy
+scikit-learn
+xgboost
+joblib
+pydantic
+faiss-cpu
+langchain
+langchain-community
+langchain-huggingface
+chromadb
+langchain-chroma
+sentence-transformers
