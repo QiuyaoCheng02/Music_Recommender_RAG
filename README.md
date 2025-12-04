@@ -1,4 +1,4 @@
-# Music Popularity Prediction & Recommendation System
+# Music Recommendation System with RAG
 
 A full-stack application that predicts the popularity tier of a song based on its audio features, recommends similar songs using high-performance vector search (FAISS), and includes an AI Chat Assistant (RAG) for interactive music discovery.
 
